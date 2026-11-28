@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shreesha G R – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#eef2f4; --surface:#ffffff; --ink:#16212b; --muted:#5a6772; --line:#d3dce2; --accent:#1f5fd6; --accent-ink:#ffffff;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark;--bg:#10171d;--surface:#18222a;--ink:#e8eef2;--muted:#9aa8b3;--line:#2a3640;--accent:#6fa0ff;--accent-ink:#10171d}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10171d;--surface:#18222a;--ink:#e8eef2;--muted:#9aa8b3;--line:#2a3640;--accent:#6fa0ff;--accent-ink:#10171d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-weight:500}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+header.hero{padding:64px 0 56px}
+h1{font:800 clamp(3rem,11vw,6.5rem)/.95 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.03em;margin:0 0 22px}
+.lead{font-size:1.25rem;max-width:34em;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:8px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font:700 1.9rem/1.15 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 22px;letter-spacing:-.01em}
+h3{font:700 1.15rem/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 4px}
+p{margin:0 0 14px;max-width:38em}
+.when{color:var(--muted);font-size:.95rem;margin:0 0 6px}
+.entry{padding:18px 20px;background:var(--surface);border-radius:14px;margin-bottom:14px;border:1px solid var(--line)}
+.entry p:last-child{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.tags li{padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);font-size:.95rem}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#work">Work</a><a href="#studying">Studying</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Shreesha G R</h1>
+    <p class="lead">Student, web developer and reel editor. I build small web apps with Next.js and edit short videos for Instagram.</p>
+    <a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Get in touch</a>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m a college student who likes turning ideas into things people can use, from a spam and phishing checker to a sports platform for Gen Z. Outside of code, I make reels and videos under @flixbyshhhh.</p>
+    <p>I learn by building, so most of what I study ends up in a project.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <p class="when">Year – Present</p>
+      <h3>Your degree / course name</h3>
+      <p>Your college or university name, city. Add your branch, current year and anything you’re proud of, like a grade, a club or an award.</p>
+    </div>
+    <div class="entry">
+      <p class="when">Year – Year</p>
+      <h3>Pre-university / Class 12</h3>
+      <p>School or college name, board and stream.</p>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Work and projects</h2>
+    <div class="grid">
+      <div class="entry"><h3>Spam risk checker</h3><p>Paste a message or link and get a Low, Medium or High risk score with the reasons behind it.</p></div>
+      <div class="entry"><h3>Sports platform MVP</h3><p>A Next.js MVP for Gen Z sports fans, built for my Milestone-1 college project.</p></div>
+      <div class="entry"><h3>Next.js chatbot</h3><p>A chatbot app with a Next.js front end and an API route for chat replies.</p></div>
+      <div class="entry"><h3>Reels and video editing</h3><p>Short-form edits for Instagram on @flixbyshhhh, with a focus on pacing and style.</p></div>
+      <div class="entry"><h3>Piezoelectric presentation</h3><p>A slide deck on piezoelectric materials: microphones, vibration sensors and pyroelectric temperature measurement.</p></div>
+    </div>
+  </section>
+
+  <section id="studying">
+    <h2>What I’m studying</h2>
+    <ul class="tags">
+      <li>Next.js</li><li>React</li><li>JavaScript</li><li>Web design</li><li>Video editing</li><li>Piezoelectric materials</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>The best place to reach me is Instagram.</p>
+    <a class="btn" href="https://www.instagram.com/flixbyshhhh" target="_blank" rel="noopener">@flixbyshhhh on Instagram</a>
+  </section>
+
+  <footer>© Shreesha G R</footer>
+</div>
+</body>
+</html>
